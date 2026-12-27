@@ -1,0 +1,8 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.pelarikalcer.game'
+  compileSdk 36
+  defaultConfig { applicationId 'com.pelarikalcer.game'; minSdk 24; targetSdk 36; versionCode 1; versionName '1.0' }
+  signingConfigs { release { storeFile rootProject.file('upload.p12'); storeType 'PKCS12'; storePassword '86aeea00f18d8cb0bde1d2a1'; keyAlias 'upload'; keyPassword '86aeea00f18d8cb0bde1d2a1' } }
+  buildTypes { release { signingConfig signingConfigs.release } }
+}
